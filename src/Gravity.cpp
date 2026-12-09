@@ -13,7 +13,7 @@ const unsigned int WIDTH = DESKTOP.size.y;
 const float SIZEFACTOR = 0.1f;
 const bool ASK4NMBER = 1;
 const bool COLLISION = 1;
-const bool GROWONCOLLISION = 0;
+const bool GROWONCOLLISION = 1;
 
 float zoom = 1.f;
 //std::set<int, std::greater<int>> rank;
